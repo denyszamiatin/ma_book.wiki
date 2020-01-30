@@ -1,4 +1,4 @@
-# In terminal:
+### In terminal:
 
 sudo -su postgres
 psql
@@ -6,4 +6,7 @@ psql
 create database ma_book;
 grant all privileges on database ma_book to ma_admin;
 
+### In .env 
+add variable
+DB_PASS ='Your_pass'
 
